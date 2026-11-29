@@ -2,12 +2,61 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/AyushR.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ayush Kankale</title>
+    <title>Ayush Kankale | Full-Stack MERN Developer</title>
+    <meta name="description" content="Ayush Kankale is a full-stack MERN developer in Pune, India, building real-time web apps and moving into cloud, DevOps and generative AI." />
+    <meta name="keywords" content="Ayush Kankale, MERN developer, full-stack developer, React developer, Node.js, Pune, portfolio" />
+    <meta name="author" content="Ayush Kankale" />
+    <meta name="theme-color" content="#0A0A12" />
+    <link rel="canonical" href="https://port-folio-three-khaki.vercel.app/" />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://port-folio-three-khaki.vercel.app/" />
+    <meta property="og:title" content="Ayush Kankale | Full-Stack MERN Developer" />
+    <meta property="og:description" content="I build full-stack products: real-time web apps with React, Node.js and MongoDB." />
+    <meta property="og:image" content="https://port-folio-three-khaki.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ayush Kankale | Full-Stack MERN Developer" />
+    <meta name="twitter:description" content="I build full-stack products: real-time web apps with React, Node.js and MongoDB." />
+    <meta name="twitter:image" content="https://port-folio-three-khaki.vercel.app/og-image.png" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- avoid a light flash before React applies a saved light theme -->
+    <script>
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "light" || (!t && matchMedia("(prefers-color-scheme: light)").matches))
+          document.documentElement.dataset.theme = "light";
+      } catch (e) {}
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ayush Kankale",
+        "jobTitle": "Full-Stack Developer",
+        "url": "https://port-folio-three-khaki.vercel.app/",
+        "address": { "@type": "PostalAddress", "addressLocality": "Pune", "addressCountry": "IN" },
+        "sameAs": ["https://github.com/dev-code-create", "https://linkedin.com/in/ayush-kankale"]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>Ayush Kankale, full-stack MERN developer. Please enable JavaScript to view this portfolio.</noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
