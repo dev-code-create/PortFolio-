@@ -5,7 +5,7 @@ import skillmeet from "../assets/skillmeet.webp";
 import reminderflow from "../assets/reminderflow.webp";
 import skycast from "../assets/skycast.webp";
 import homevista from "../assets/homevista.webp";
-import photo from "../assets/ayush.webp";
+import photo from "../assets/ayush-photo.webp";
 
 export const site = {
   url: "https://port-folio-three-khaki.vercel.app",
