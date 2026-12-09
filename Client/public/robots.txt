@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://port-folio-three-khaki.vercel.app/sitemap.xml
+Sitemap: https://ayushkankale.in/sitemap.xml
+

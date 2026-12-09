@@ -8,7 +8,7 @@ import homevista from "../assets/homevista.webp";
 import photo from "../assets/ayush-photo.webp";
 
 export const site = {
-  url: "https://port-folio-three-khaki.vercel.app",
+  url: "https://ayushkankale.in",
   name: "Ayush Kankale",
   firstName: "Ayush",
   initials: "AK",
